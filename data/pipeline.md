@@ -592,6 +592,9 @@
 - [ ] https://jobs.ashbyhq.com/truelogic/e6e5b493-f593-4f9f-b923-b3566a76e629 | Truelogic | Senior SDET - Real Estate
 - [ ] https://jobs.lever.co/ciandt/a5e04182-c3ab-4311-9a1b-b6e662120966 | CI&T | [Job-32907]  Senior SDET
 
+- [ ] https://jobs.ashbyhq.com/truelogic/fe49860c-fac8-426d-81c3-8413aab89599 | Truelogic | Senior SDET - Real Estate
+- [ ] https://job-boards.greenhouse.io/encora10/jobs/5315698007 | Encora | Senior QA Automation 
+
 ## Procesadas
 
 - [x] #002 | https://remotive.com/remote/jobs/qa/senior-sdet-senior-qa-automation-engineer-4124516 | RapidFort | SR SDET / Sr QA Automation Engineer | 1.5/5 | ❌
