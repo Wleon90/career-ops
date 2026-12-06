@@ -597,6 +597,8 @@
 
 - [ ] https://jobs.ashbyhq.com/truelogic/980a5d6d-2307-4504-8a1f-557c16d02a73 | Truelogic | Senior SDET - Real Estate
 
+- [ ] https://jobs.ashbyhq.com/truelogic/5c27404f-0d9a-4332-839b-993a9091d6c9 | Truelogic | Senior SDET - Real Estate
+
 ## Procesadas
 
 - [x] #002 | https://remotive.com/remote/jobs/qa/senior-sdet-senior-qa-automation-engineer-4124516 | RapidFort | SR SDET / Sr QA Automation Engineer | 1.5/5 | ❌
