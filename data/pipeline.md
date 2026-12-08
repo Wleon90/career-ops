@@ -599,6 +599,9 @@
 
 - [ ] https://jobs.ashbyhq.com/truelogic/5c27404f-0d9a-4332-839b-993a9091d6c9 | Truelogic | Senior SDET - Real Estate
 
+- [ ] https://jobs.ashbyhq.com/truelogic/98a97aeb-8b50-469f-96fb-b6e14ec37c90 | Truelogic | Senior SDET - Real Estate
+- [ ] https://job-boards.greenhouse.io/checkr/jobs/8457903 | Checkr | Senior IT Identity Automation Engineer
+
 ## Procesadas
 
 - [x] #002 | https://remotive.com/remote/jobs/qa/senior-sdet-senior-qa-automation-engineer-4124516 | RapidFort | SR SDET / Sr QA Automation Engineer | 1.5/5 | ❌
