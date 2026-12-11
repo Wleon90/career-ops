@@ -604,6 +604,9 @@
 
 - [ ] https://job-boards.greenhouse.io/gitlab/jobs/8970804002 | GitLab | Quality Assurance Engineer
 
+- [ ] https://job-boards.greenhouse.io/encora10/jobs/5323566007 | Encora | Senior Performance QA Engineer
+- [ ] https://job-boards.greenhouse.io/encora10/jobs/5323893007 | Encora | Senior QA Automation Engineer
+
 ## Procesadas
 
 - [x] #002 | https://remotive.com/remote/jobs/qa/senior-sdet-senior-qa-automation-engineer-4124516 | RapidFort | SR SDET / Sr QA Automation Engineer | 1.5/5 | ❌
