@@ -607,6 +607,8 @@
 - [ ] https://job-boards.greenhouse.io/encora10/jobs/5323566007 | Encora | Senior Performance QA Engineer
 - [ ] https://job-boards.greenhouse.io/encora10/jobs/5323893007 | Encora | Senior QA Automation Engineer
 
+- [ ] https://job-boards.greenhouse.io/encora10/jobs/5315973007 | Encora | Senior QA Engineer Automation
+
 ## Procesadas
 
 - [x] #002 | https://remotive.com/remote/jobs/qa/senior-sdet-senior-qa-automation-engineer-4124516 | RapidFort | SR SDET / Sr QA Automation Engineer | 1.5/5 | ❌
