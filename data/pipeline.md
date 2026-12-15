@@ -609,6 +609,8 @@
 
 - [ ] https://job-boards.greenhouse.io/encora10/jobs/5315973007 | Encora | Senior QA Engineer Automation
 
+- [ ] https://job-boards.greenhouse.io/checkr/jobs/8485411 | Checkr | Senior IAM Automation Engineer
+
 ## Procesadas
 
 - [x] #002 | https://remotive.com/remote/jobs/qa/senior-sdet-senior-qa-automation-engineer-4124516 | RapidFort | SR SDET / Sr QA Automation Engineer | 1.5/5 | ❌
