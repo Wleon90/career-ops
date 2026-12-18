@@ -617,6 +617,8 @@
 - [ ] https://job-boards.greenhouse.io/santex/jobs/8989338002 | Santex | Senior QA Automation
 - [ ] https://jobs.lever.co/distro/4577997e-66c2-4bee-8367-b0de99496877 | Distro | Regulatory & Quality Control Associate
 
+- [ ] https://moduscreate.com/careers/8238502003?gh_jid=8238502003 | Modus Create | Principal Quality Engineer (AI-Assisted & Agentic Testing)
+
 ## Procesadas
 
 - [x] #002 | https://remotive.com/remote/jobs/qa/senior-sdet-senior-qa-automation-engineer-4124516 | RapidFort | SR SDET / Sr QA Automation Engineer | 1.5/5 | ❌
