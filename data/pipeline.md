@@ -619,6 +619,8 @@
 
 - [ ] https://moduscreate.com/careers/8238502003?gh_jid=8238502003 | Modus Create | Principal Quality Engineer (AI-Assisted & Agentic Testing)
 
+- [ ] https://job-boards.greenhouse.io/encora10/jobs/5310616007 | Encora | Senior QA Engineer
+
 ## Procesadas
 
 - [x] #002 | https://remotive.com/remote/jobs/qa/senior-sdet-senior-qa-automation-engineer-4124516 | RapidFort | SR SDET / Sr QA Automation Engineer | 1.5/5 | ❌
