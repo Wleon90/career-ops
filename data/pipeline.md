@@ -623,6 +623,8 @@
 
 - [ ] https://job-boards.greenhouse.io/encora10/jobs/5331094007 | Encora | Senior QA Engineer
 
+- [ ] https://job-boards.greenhouse.io/checkr/jobs/8506848 | Checkr | Senior IAM Automation Engineer (Okta)
+
 ## Procesadas
 
 - [x] #002 | https://remotive.com/remote/jobs/qa/senior-sdet-senior-qa-automation-engineer-4124516 | RapidFort | SR SDET / Sr QA Automation Engineer | 1.5/5 | ❌
