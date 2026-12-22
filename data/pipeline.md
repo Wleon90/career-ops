@@ -625,6 +625,9 @@
 
 - [ ] https://job-boards.greenhouse.io/checkr/jobs/8506848 | Checkr | Senior IAM Automation Engineer (Okta)
 
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8974523002 | GitLab | Senior Automation Engineer, IT
+- [ ] https://job-boards.greenhouse.io/nortal/jobs/5333289007 | Nortal | (PR0083) Product Quality Engineer ( AI First )
+
 ## Procesadas
 
 - [x] #002 | https://remotive.com/remote/jobs/qa/senior-sdet-senior-qa-automation-engineer-4124516 | RapidFort | SR SDET / Sr QA Automation Engineer | 1.5/5 | ❌
