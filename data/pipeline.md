@@ -628,6 +628,10 @@
 - [ ] https://job-boards.greenhouse.io/gitlab/jobs/8974523002 | GitLab | Senior Automation Engineer, IT
 - [ ] https://job-boards.greenhouse.io/nortal/jobs/5333289007 | Nortal | (PR0083) Product Quality Engineer ( AI First )
 
+- [ ] https://job-boards.greenhouse.io/encora10/jobs/5335916007 | Encora | Semi Senior Functional QA Automation
+- [ ] https://job-boards.greenhouse.io/encora10/jobs/5335877007 | Encora | Senior QA Automation
+- [ ] https://job-boards.greenhouse.io/encora10/jobs/5335806007 | Encora | Senior QA Automation SAP
+
 ## Procesadas
 
 - [x] #002 | https://remotive.com/remote/jobs/qa/senior-sdet-senior-qa-automation-engineer-4124516 | RapidFort | SR SDET / Sr QA Automation Engineer | 1.5/5 | ❌
