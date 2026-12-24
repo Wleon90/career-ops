@@ -632,6 +632,14 @@
 - [ ] https://job-boards.greenhouse.io/encora10/jobs/5335877007 | Encora | Senior QA Automation
 - [ ] https://job-boards.greenhouse.io/encora10/jobs/5335806007 | Encora | Senior QA Automation SAP
 
+- [ ] https://www.samsara.com/company/careers/roles/8393895?gh_jid=8393895 | Samsara | Sr. Automation Engineer
+- [ ] https://job-boards.greenhouse.io/coherehealth/jobs/8231486003 | Cohere Health | Sr. SDET Engineer
+- [ ] https://job-boards.greenhouse.io/encora10/jobs/5336447007 | Encora | Analista QA Mid
+- [ ] https://job-boards.greenhouse.io/encora10/jobs/5335869007 | Encora | Senior QA Automation
+- [ ] https://job-boards.greenhouse.io/encora10/jobs/5336366007 | Encora | Senior QA Automation (C#)
+- [ ] https://job-boards.greenhouse.io/encora10/jobs/5336445007 | Encora | Senior QA Automation Engineer
+- [ ] https://job-boards.greenhouse.io/encora10/jobs/5336308007 | Encora | Senior QA Engineer
+
 ## Procesadas
 
 - [x] #002 | https://remotive.com/remote/jobs/qa/senior-sdet-senior-qa-automation-engineer-4124516 | RapidFort | SR SDET / Sr QA Automation Engineer | 1.5/5 | ❌
