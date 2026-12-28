@@ -644,6 +644,13 @@
 
 - [ ] https://job-boards.greenhouse.io/encora10/jobs/5336307007 | Encora | Senior QA Engineer
 
+- [ ] https://job-boards.greenhouse.io/ethoslife/jobs/8990190002 | Ethos Life | Quality Assurance Associate
+- [ ] https://jobs.lever.co/oowlish/d6ad00bb-df39-44ac-a2ed-40f02212de17 | Oowlish | Senior SDET (Java & Selenium)
+- [ ] https://job-boards.greenhouse.io/encora10/jobs/5329372007 | Encora | QA Automation Funcional
+- [ ] https://job-boards.greenhouse.io/encora10/jobs/5331096007 | Encora | Senior QA Engineer
+- [ ] https://jobs.lever.co/ciandt/9174723a-d4be-4781-b5cc-68c1a40103c2 | CI&T | [Job - 33171] Senior Quality Assurance Engineer (Manual & Automation), Brazil
+- [ ] https://jobs.lever.co/ciandt/41b4882e-e56f-47f9-af99-c5118e728952 | CI&T | [Job - 33172] Senior SDET (Full Stack & Salesforce), Brazil
+
 ## Procesadas
 
 - [x] #002 | https://remotive.com/remote/jobs/qa/senior-sdet-senior-qa-automation-engineer-4124516 | RapidFort | SR SDET / Sr QA Automation Engineer | 1.5/5 | ❌
