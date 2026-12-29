@@ -651,6 +651,8 @@
 - [ ] https://jobs.lever.co/ciandt/9174723a-d4be-4781-b5cc-68c1a40103c2 | CI&T | [Job - 33171] Senior Quality Assurance Engineer (Manual & Automation), Brazil
 - [ ] https://jobs.lever.co/ciandt/41b4882e-e56f-47f9-af99-c5118e728952 | CI&T | [Job - 33172] Senior SDET (Full Stack & Salesforce), Brazil
 
+- [ ] https://job-boards.greenhouse.io/nortal/jobs/5338693007 | Nortal | (1651) Senior QA Engineer
+
 ## Procesadas
 
 - [x] #002 | https://remotive.com/remote/jobs/qa/senior-sdet-senior-qa-automation-engineer-4124516 | RapidFort | SR SDET / Sr QA Automation Engineer | 1.5/5 | ❌
